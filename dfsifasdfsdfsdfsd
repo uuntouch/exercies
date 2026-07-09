@@ -1,0 +1,26 @@
+[33mcommit a65f3f733169b4ef2825207e3aca69bba843d20f[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmaster[m[33m)[m
+Author: uuntouch <uuntouch@yandex.ru>
+Date:   Thu Jul 9 14:34:50 2026 +0300
+
+    First commit. Add .gitignore and README files
+
+[1mdiff --git a/.README.swn b/.README.swn[m
+[1mnew file mode 100644[m
+[1mindex 0000000..cb17cc6[m
+Binary files /dev/null and b/.README.swn differ
+[1mdiff --git a/.README.swo b/.README.swo[m
+[1mnew file mode 100644[m
+[1mindex 0000000..e90ebd8[m
+Binary files /dev/null and b/.README.swo differ
+[1mdiff --git a/.README.swp b/.README.swp[m
+[1mnew file mode 100644[m
+[1mindex 0000000..6611b85[m
+Binary files /dev/null and b/.README.swp differ
+[1mdiff --git a/README b/README[m
+[1mnew file mode 100644[m
+[1mindex 0000000..b2b9cc9[m
+[1m--- /dev/null[m
+[1m+++ b/README[m
+[36m@@ -0,0 +1,2 @@[m
+[32m+[m[32mhello[m
+[32m+[m[32mtest[m
